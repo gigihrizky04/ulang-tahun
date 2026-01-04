@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: #333;
+    }
+
+    .card {
+      background: white;
+      border-radius: 24px;
+      padding: 32px 24px;
+      width: 90%;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      animation: fadeIn 1.5s ease;
+    }
+
+    h1 {
+      font-size: 2em;
+      margin-bottom: 8px;
+      color: #ff5f7e;
+    }
+
+    h2 {
+      font-size: 1.05em;
+      font-weight: 500;
+      margin-bottom: 24px;
+      color: #555;
+    }
+
+    p {
+      font-size: 1em;
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+
+    .heart {
+      font-size: 2.8em;
+      margin: 16px 0 24px;
+      animation: pulse 1.4s infinite;
+    }
+
+    /* ===== SLIDER + CAPTION ===== */
+    .slider {
+      display: flex;
+      overflow-x: auto;
+      gap: 16px;
+      margin: 20px 0 24px;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .slide {
+      width: 80%;
+      flex-shrink: 0;
+      scroll-snap-align: center;
+      text-align: center;
+    }
+
+    .slide img {
+      width: 75%;
+      border-radius: 18px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+      object-fit: cover;
+    }
+
+    .slide span {
+      display: block;
+      margin-top: 8px;
+      font-size: 0.9em;
+      color: #666;
+      font-style: italic;
+    }
+
+    footer {
+      margin-top: 20px;
+      font-style: italic;
+      font-size: 0.95em;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 360px) {
+      h1 { font-size: 1.7em; }
+      .heart { font-size: 2.4em; }
+    }
+  </style>
+
+  <!-- MUSIK -->
+  <audio id="bgm" autoplay loop muted>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7c8b1b8b6c.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    // Aktifkan musik setelah tap pertama (aturan browser HP)
+    document.addEventListener('click', () => {
+      const bgm = document.getElementById('bgm');
+      bgm.muted = false;
+      bgm.play();
+    }, { once: true });
+  </script>
+</head>
+
+<body title="Aku bikin ini khusus buat kamu. Buka jam 12 ya 🤍">
+  <div class="card">
+    <h1>Happy Birthday 🎉</h1>
+    <h2>For My Beautiful Girlfriend</h2>
+
+    <div class="heart">❤️</div>
+
+    <!-- SLIDER FOTO -->
+    <div class="slider">
+      <div class="slide">
+        <img src="foto dieng.jpeg">
+        <span>lucu bgt yaa kita ke dieng omg gemas</span>
+      </div>
+
+      <div class="slide">
+        <img src="foto bunga.jpeg">
+        <span>ini waktu aku kasih kamu ke bandungan</span>
+      </div>
+
+      <div class="slide">
+        <img src="foto dinoo.png">
+        <span>abis mam es krim paha ayam goreng di bakerzin hahaha</span>
+      </div>
+    </div>
+
+    <p>
+      Tepat di hari spesial ulang tahunmu yang ke-22 ini, aku cuma mau bilang:
+      makasih udah hadir di hidupku byyyyy :).
+    </p>
+
+    <p>
+      Semoga di usia baru ini, semua hal baik mendekat ke kamu,
+      semua doa pelan-pelan menemukan jalannya,
+      dan semua lelahmu terbayar dengan kebahagiaan yang tulus.
+    </p>
+
+    <p>
+      Aku harap aku masih bisa ada di sampingmu,
+      di ulang tahun-ulang tahun berikutnya,
+      merayakan kamu, lagi dan lagi.
+    </p>
+
+    <footer>
+      lovely,<br>
+      <strong>❤️ from ur strong boyfieee</strong>
+    </footer>
+  </div>
+</body>
+</html>
